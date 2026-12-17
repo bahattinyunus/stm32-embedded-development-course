@@ -27,7 +27,7 @@ Bu dersin amacı, gömülü yazılım mühendisliği hakkında bilgi edinmek, **
 
 ---
 
-## � Neler Öğreneceksiniz?
+## • Neler Öğreneceksiniz?
 
 Bu eğitim seti ile aşağıdaki konularda uzmanlaşacaksınız:
 
@@ -84,7 +84,7 @@ Proje örneklerini uygulayabilmek için aşağıdaki donanımlara ihtiyacınız 
 
 ---
 
-## � Proje Yapısı
+## • Proje Yapısı
 
 Depo, kolay erişim için konulara göre ayrılmış klasörlerden oluşmaktadır:
 
